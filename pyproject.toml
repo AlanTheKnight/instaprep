@@ -2,12 +2,17 @@
 name = "instaprep"
 version = "0.1.0"
 description = "Turn edited JPGs into Instagram-ready posts: stack, pad, split, and auto-build uniform carousels."
+readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 dependencies = [
     "pillow>=11.0",
     "click>=8.1",
 ]
+
+[project.urls]
+Homepage = "https://github.com/AlanTheKnight/instaprep"
+Issues = "https://github.com/AlanTheKnight/instaprep/issues"
 
 [project.scripts]
 instaprep = "instaprep.cli:main"

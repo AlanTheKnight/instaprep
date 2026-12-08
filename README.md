@@ -81,3 +81,7 @@ instaprep clean ./export --all                        # also drop EXIF/IPTC (kee
 
 Common options: `-o/--out` (default `./instagram`), `-r/--ratio`, `-w/--width`,
 `-c/--color` (padding color, e.g. `black` or `#f5f5f5`), `-q/--quality`.
+
+## License
+
+[MIT](LICENSE)

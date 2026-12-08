@@ -3,6 +3,7 @@ name = "instaprep"
 version = "0.1.0"
 description = "Turn edited JPGs into Instagram-ready posts: stack, pad, split, and auto-build uniform carousels."
 requires-python = ">=3.10"
+license = "MIT"
 dependencies = [
     "pillow>=11.0",
     "click>=8.1",

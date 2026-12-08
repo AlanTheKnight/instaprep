@@ -1,0 +1,19 @@
+[project]
+name = "instaprep"
+version = "0.1.0"
+description = "Turn edited JPGs into Instagram-ready posts: stack, pad, split, and auto-build uniform carousels."
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=11.0",
+    "click>=8.1",
+]
+
+[project.scripts]
+instaprep = "instaprep.cli:main"
+
+[tool.poetry]
+packages = [{ include = "instaprep", from = "src" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
